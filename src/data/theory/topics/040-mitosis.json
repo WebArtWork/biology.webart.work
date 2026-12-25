@@ -1,0 +1,52 @@
+{
+	"n": 40,
+	"slug": "040-mitosis",
+	"title": {
+		"en": "Mitosis",
+		"ua": "Мітоз"
+	},
+	"short": {
+		"en": "Mitosis is the division of a eukaryotic cell nucleus that gives two nuclei with the same set of chromosomes as the parent nucleus. The cytoplasm then usually divides too. This is how a scraped knee heals: skin cells divide and replace the lost ones. Its phases are prophase, metaphase, anaphase and telophase. Remember: DNA is copied before mitosis, during interphase, not during mitosis itself.",
+		"ua": "Мітозом називають поділ ядра еукаріотичної клітини, унаслідок якого утворюються два ядра з таким самим набором хромосом, як у материнському. Потім зазвичай ділиться й цитоплазма. Саме так загоюється подряпане коліно: клітини шкіри діляться й замінюють втрачені. Фази мітозу: профаза, метафаза, анафаза й телофаза. Пам’ятайте: ДНК подвоюється перед мітозом, в інтерфазі, а не під час самого мітозу."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key terms and processes",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові поняття та процеси",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In the late 1870s and early 1880s the German biologist Walther Flemming studied dividing cells of salamanders, using dyes that stain the material of the nucleus. He saw thread-like structures split lengthwise and move apart, and named the process mitosis after the Greek word for thread.",
+			"rules": "Before mitosis, in the S period of interphase, every chromosome is copied and then consists of two identical sister chromatids joined at the centromere (2n4c). In prophase chromosomes condense and become visible, the nucleolus disappears, the spindle of microtubules forms, and at the end the nuclear envelope breaks down. In metaphase chromosomes line up at the equator, and spindle fibers from both poles attach to their centromeres. In anaphase the sister chromatids separate and are pulled to opposite poles; each is now a chromosome. In telophase chromosomes uncoil, nuclear envelopes and nucleoli form again and the spindle disappears. Cytokinesis, the division of the cytoplasm, follows. An animal cell pinches in from outside by a ring of protein filaments. A plant cell has a rigid wall, so vesicles from the Golgi apparatus build a cell plate that grows from the center outward.",
+			"method": "n is the number of chromosomes in one set, c the amount of DNA in one set. A cell before mitosis: 2n4c. Prophase: 2n4c. Metaphase: 2n4c. Anaphase: 4n4c in the whole cell (2n2c moving to each pole). Telophase: 2n2c in each new nucleus. A human body cell has 2n = 46 chromosomes, so in anaphase it briefly has 92. Cell cycle: the life of a cell from its formation to the end of its own division; it includes interphase (G1, S, G2) and mitosis. Spindle: microtubules that move chromosomes; animal cells organize it with centrosomes containing centrioles, flowering plants have no centrioles. Amitosis: direct division of the nucleus by pinching, without condensed chromosomes or a spindle, so genetic material may be shared unevenly. It occurs in the large nucleus of ciliates and in some damaged cells.",
+			"example": "To name a phase on a micrograph, ask where the chromosomes are. Condensed but scattered: prophase. In one row across the middle: metaphase. Two groups moving to the poles: anaphase. Two compact groups at the poles with envelopes forming: telophase. To count, follow centromeres: each centromere means one chromosome, whether it has one chromatid or two.",
+			"mistakes": "An onion root cell has 2n = 16. How many chromosomes and chromatids are there in metaphase, and how many chromosomes in anaphase? In metaphase there are 16 chromosomes, each with two chromatids, so 32 chromatids. In anaphase the chromatids separate and become chromosomes: 32 in the cell, 16 moving to each pole. Each daughter cell receives 16. Try it: how many cells arise from one cell after 4 successive mitoses, if none dies? (Answer: 2⁴ = 16.)",
+			"practice": "Daughter cells are genetically identical only if copying and separation go without errors; mutations and faults of the spindle happen. Mitosis is not always followed by cytokinesis, which gives multinucleate cells, as in many fungi. Bacteria have no nucleus and do not divide by mitosis. Mitosis provides growth, repair and asexual reproduction. Common mistakes: placing DNA replication in prophase, counting chromatids as chromosomes in metaphase, confusing metaphase with anaphase, and saying that a plant cell pinches in two.",
+			"related": "Meiosis (#41); Cell Theory (#15); Nucleic Acids: DNA and RNA (#12)"
+		},
+		"ua": {
+			"idea": "Наприкінці 1870-х і на початку 1880-х років німецький біолог Вальтер Флемінг вивчав клітини саламандр, що діляться, використовуючи барвники, які забарвлюють речовину ядра. Він побачив, як ниткоподібні структури розщеплюються вздовж і розходяться, та назвав процес мітозом від грецького слова «нитка».",
+			"rules": "Перед мітозом, у синтетичному періоді інтерфази, кожна хромосома подвоюється й складається з двох однакових сестринських хроматид, з’єднаних у центромері (2n4c). У профазі хромосоми спіралізуються й стають видимими, зникає ядерце, формується веретено поділу з мікротрубочок, а наприкінці руйнується ядерна оболонка. У метафазі хромосоми вишиковуються по екватору клітини, а нитки веретена від обох полюсів прикріплюються до центромер. В анафазі сестринські хроматиди відокремлюються й розходяться до протилежних полюсів; кожна тепер є окремою хромосомою. У телофазі хромосоми деспіралізуються, відновлюються ядерні оболонки та ядерця, веретено зникає. Далі відбувається цитокінез, поділ цитоплазми. Тваринна клітина перешнуровується ззовні кільцем білкових філаментів. Рослинна клітина має жорстку стінку, тому пухирці апарату Гольджі утворюють клітинну пластинку, яка росте від центра до периферії.",
+			"method": "n означає кількість хромосом в одному наборі, c кількість ДНК в одному наборі. Клітина перед мітозом: 2n4c. Профаза: 2n4c. Метафаза: 2n4c. Анафаза: 4n4c у всій клітині (по 2n2c рухається до кожного полюса). Телофаза: 2n2c у кожному новому ядрі. Соматична клітина людини має 2n = 46 хромосом, тож в анафазі їх короткочасно 92. Клітинний цикл: життя клітини від її утворення до завершення власного поділу; він охоплює інтерфазу (G1, S, G2) та мітоз. Веретено поділу: мікротрубочки, що переміщують хромосоми; у тваринних клітинах його організовують клітинні центри з центріолями, у квіткових рослин центріолей немає. Амітоз: прямий поділ ядра перетяжкою без спіралізації хромосом і веретена, тому спадковий матеріал може розподілятися нерівномірно. Він трапляється, наприклад, у великому ядрі інфузорій та в деяких старіючих чи пошкоджених клітинах.",
+			"example": "Щоб визначити фазу на мікрофотографії, з’ясуйте, де хромосоми. Ущільнені, але розкидані: профаза. В один ряд посередині: метафаза. Дві групи, що рухаються до полюсів: анафаза. Дві щільні групи біля полюсів, навколо яких формуються оболонки: телофаза. Щоб порахувати хромосоми, стежте за центромерами: кожна центромера означає одну хромосому, хоч би вона мала одну чи дві хроматиди.",
+			"mistakes": "Клітина кореня цибулі має 2n = 16. Скільки хромосом і хроматид у метафазі та скільки хромосом в анафазі? У метафазі 16 хромосом, кожна з двома хроматидами, тобто 32 хроматиди. В анафазі хроматиди відокремлюються й стають хромосомами: у клітині їх 32, по 16 рухається до кожного полюса. Кожна дочірня клітина отримує 16. Спробуйте самі: скільки клітин утвориться з однієї після 4 послідовних мітозів, якщо жодна не загине? (Відповідь: 2⁴ = 16.)",
+			"practice": "Дочірні клітини генетично однакові, лише якщо подвоєння й розходження пройшли без помилок; мутації та збої веретена трапляються. За мітозом не завжди йде цитокінез, і тоді утворюються багатоядерні клітини, як у багатьох грибів. Бактерії не мають ядра й мітозом не діляться. Неконтрольований поділ клітин може спричинити пухлини. Мітоз забезпечує ріст, відновлення тканин і нестатеве розмноження. Типові помилки: відносити подвоєння ДНК до профази, рахувати в метафазі хроматиди як хромосоми, плутати метафазу з анафазою та вважати, що рослинна клітина ділиться перетяжкою.",
+			"related": "Мейоз (#41); Клітинна теорія (#15); Нуклеїнові кислоти: ДНК і РНК (#12)"
+		}
+	}
+}

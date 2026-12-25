@@ -1,0 +1,52 @@
+{
+	"n": 154,
+	"slug": "154-food-chains-food-webs-and-trophic-levels",
+	"title": {
+		"en": "Food Chains, Food Webs and Trophic Levels",
+		"ua": "Ланцюги живлення, трофічні рівні та трофічні сітки"
+	},
+	"short": {
+		"en": "A food chain shows who eats whom and how matter and energy pass along: grass, grasshopper, frog, stork. Each step is a trophic level. In nature chains cross and form food webs, because most animals eat more than one kind of food. Only a small part of the energy, roughly a tenth, reaches the next level, so chains are short. Arrows point from the food to the eater.",
+		"ua": "Ланцюг живлення показує, хто кого їсть і як передаються речовина та енергія: трава, коник, жаба, лелека. Кожна ланка відповідає трофічному рівню. У природі ланцюги переплітаються в трофічні сітки, бо більшість тварин споживає не один вид їжі. До наступного рівня доходить лише мала частина енергії, приблизно десята, тому ланцюги короткі. Стрілки спрямовують від їжі до того, хто її їсть."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key terms and processes",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові поняття та процеси",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In 1927 the British ecologist Charles Elton, in his book Animal Ecology, described food chains and noted that animals at the end of a chain are usually few. In 1942 the American ecologist Raymond Lindeman analyzed a lake as a system of trophic levels and followed how energy passes from one level to the next. This explained why chains cannot be very long.",
+			"rules": "Producers, mainly plants, algae and cyanobacteria, make organic matter from inorganic substances, mostly by photosynthesis. Consumers eat other organisms. Decomposers, mainly bacteria and fungi, break dead organic matter down to inorganic substances that producers use again. Matter can circulate, but energy flows one way: at each level much of it is spent on respiration and released as heat, and some stays in waste and uneaten remains.",
+			"method": "A trophic level is the position of an organism in a chain. Producers form the first level, primary consumers (herbivores) the second, secondary consumers the third, tertiary consumers the fourth. A grazing chain starts with living producers: grass → hare → fox. A detritus chain starts with detritus, that is, dead organic matter: fallen leaves → earthworm → blackbird → sparrowhawk. A food web is a set of linked chains. On average about 10 % of the energy of one level is built into the next; real values vary widely.",
+			"example": "Start a grazing chain with a producer and a detritus chain with dead matter. Draw arrows from food to eater. Count levels from the start: a secondary consumer stands on the third level. In tasks with the 10 % rule, multiply by 10 for each step back toward the producers and divide by 10 for each step forward. To predict the effect of removing a species, follow both its food and its enemies, then check other food links.",
+			"mistakes": "In the chain phytoplankton → zooplankton → small fish → pike, how much phytoplankton is needed for a pike to gain 5 kg? Use the 10 % rule for mass, as school tasks do. Small fish: 5 × 10 = 50 kg. Zooplankton: 50 × 10 = 500 kg. Phytoplankton: 500 × 10 = 5000 kg. Answer: 5000 kg. Try it: producers store 40 000 kJ; how much energy reaches the third level? (Answer: 400 kJ, because 40 000 → 4000 → 400.)",
+			"practice": "One species can sit on several levels: a bear eats berries and fish. The 10 % rule is only an estimate. Removing one species can change a whole web: where sea otters disappeared along Pacific coasts, sea urchins multiplied and destroyed kelp forests. Such results depend on the other links, so they are not always predictable. Common mistakes are drawing arrows from the eater to the food, calling a secondary consumer the second level, and saying that energy circulates like matter.",
+			"related": "Biotic Interactions (#152); Photosynthesis: the Light-Dependent Reactions (#29); Cellular Respiration (#28)"
+		},
+		"ua": {
+			"idea": "1927 року британський еколог Чарлз Елтон у книжці «Екологія тварин» описав ланцюги живлення й помітив, що тварин наприкінці ланцюга зазвичай мало. 1942 року американський еколог Реймонд Ліндеман розглянув озеро як систему трофічних рівнів і простежив, як енергія переходить з одного рівня на інший. Це пояснило, чому ланцюги не можуть бути дуже довгими.",
+			"rules": "Продуценти, переважно рослини, водорості та ціанобактерії, утворюють органічні речовини з неорганічних, здебільшого шляхом фотосинтезу. Консументи живляться іншими організмами. Редуценти, переважно бактерії та гриби, розкладають відмерлу органіку до неорганічних речовин, які знову використовують продуценти. Речовини можуть здійснювати колообіг, а енергія рухається в один бік: на кожному рівні значну її частину витрачено на дихання й розсіяно у вигляді тепла, а частина лишається у відходах і нез’їдених рештках.",
+			"method": "Трофічним рівнем називають місце організму в ланцюгу живлення. Продуценти утворюють перший рівень, консументи I порядку (рослиноїдні) другий, консументи II порядку третій, консументи III порядку четвертий. Пасовищний ланцюг (ланцюг виїдання) починається з живих продуцентів: трава → заєць → лисиця. Детритний ланцюг (ланцюг розкладання) починається з детриту, тобто відмерлої органіки: опале листя → дощовий черв’як → дрізд → яструб. Трофічна сітка є сукупністю переплетених ланцюгів. У середньому в біомасу наступного рівня переходить близько 10 % енергії попереднього; реальні значення дуже різняться.",
+			"example": "Пасовищний ланцюг починайте з продуцента, а детритний з відмерлої органіки. Стрілки проводьте від їжі до того, хто її споживає. Рівні рахуйте від початку: консумент II порядку стоїть на третьому рівні. У задачах на правило 10 % множте на 10 на кожен крок назад до продуцентів і діліть на 10 на кожен крок уперед. Щоб передбачити наслідки зникнення виду, простежте і його їжу, і його ворогів, а потім перевірте інші трофічні зв’язки.",
+			"mistakes": "У ланцюгу фітопланктон → зоопланктон → дрібна риба → щука скільки фітопланктону потрібно, щоб маса щуки зросла на 5 кг? Правило 10 % застосуйте до маси, як у шкільних задачах. Дрібна риба: 5 × 10 = 50 кг. Зоопланктон: 50 × 10 = 500 кг. Фітопланктон: 500 × 10 = 5000 кг. Відповідь: 5000 кг. Спробуйте самі: продуценти запасли 40 000 кДж; скільки енергії дійде до третього рівня? (Відповідь: 400 кДж, бо 40 000 → 4000 → 400.)",
+			"practice": "Один вид може займати кілька рівнів: ведмідь їсть і ягоди, і рибу. Правило 10 % дає лише оцінку. Зникнення одного виду може змінити всю сітку: там, де на тихоокеанському узбережжі зникали калани, розмножувалися морські їжаки та знищували зарості бурих водоростей. Такі наслідки залежать від інших зв’язків, тому їх не завжди можна передбачити. Типові помилки: проводити стрілки від споживача до їжі, відносити консумента II порядку до другого трофічного рівня і вважати, що енергія здійснює колообіг так само, як речовини.",
+			"related": "Біотичні зв’язки (#152); Фотосинтез: світлова фаза (#29); Клітинне дихання: цикл Кребса і дихальний ланцюг (#28)"
+		}
+	}
+}

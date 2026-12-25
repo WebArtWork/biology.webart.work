@@ -1,0 +1,52 @@
+{
+	"n": 21,
+	"slug": "021-mitochondria-and-plastids",
+	"title": {
+		"en": "Mitochondria and Plastids",
+		"ua": "Двомембранні органели: мітохондрії та пластиди"
+	},
+	"short": {
+		"en": "Mitochondria and plastids are organelles surrounded by two membranes. Mitochondria release energy from organic substances and store much of it in ATP. Plastids occur in plants and algae; green chloroplasts carry out photosynthesis. Both kinds of organelle have their own DNA and ribosomes, a trace of their origin from ancient bacteria. A leaf cell has chloroplasts and mitochondria, so do not think that plants have only the former.",
+		"ua": "Мітохондрії та пластиди є органелами, оточеними двома мембранами. Мітохондрії вивільняють енергію органічних речовин і запасають значну її частину в АТФ. Пластиди є в рослин і водоростей; зелені хлоропласти здійснюють фотосинтез. Обидва типи органел мають власні ДНК і рибосоми, що свідчить про їхнє походження від давніх бактерій. Клітина листка має і хлоропласти, і мітохондрії, тому не вважайте, що в рослин є лише перші."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key terms and processes",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові поняття та процеси",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Microscopists of the 19th century described both organelles. Andreas Schimper distinguished the types of plastids in the 1880s, and the name mitochondrion appeared at the end of that century. In the early 20th century Konstantin Mereschkowski proposed that plastids descend from once free-living organisms. The idea was widely doubted until Lynn Margulis gave it strong arguments in 1967. Later comparison of DNA supported it.",
+			"rules": "A mitochondrion has a smooth outer membrane and an inner membrane folded into cristae. The space inside is the matrix. The folds give a large surface for the proteins that make ATP, so cells that need much energy, such as heart muscle cells, have many mitochondria with dense cristae. A chloroplast also has two outer membranes. Inside is the stroma, a fluid with a third membrane system: flat sacs called thylakoids, stacked into grana. Thylakoid membranes hold chlorophyll and give a large surface for catching light. The stroma is where sugars are assembled.",
+			"method": "Matrix: the inner content of a mitochondrion. Crista: a fold of its inner membrane. Stroma: the inner content of a chloroplast. Thylakoid: a flat membrane sac; granum: a stack of thylakoids. Plastids come in three main types. Chloroplasts are green and photosynthesize. Chromoplasts contain carotenoids and give yellow, orange or red color to many fruits, petals and roots such as the carrot. Leucoplasts are colorless and store substances, for example starch in potato tubers. Plastids can change type: in light, leucoplasts of a potato tuber become chloroplasts; in a ripening tomato, chloroplasts become chromoplasts. Mitochondria and plastids contain circular DNA and 70S ribosomes and multiply by division. They are called semi-autonomous, because most of their proteins are encoded by genes in the nucleus. Endosymbiotic theory states that mitochondria descend from aerobic bacteria and plastids from cyanobacteria that were taken in by ancestral cells and stayed as partners.",
+			"example": "On a diagram, find the double membrane, then look inside: folds growing from the inner membrane mean a mitochondrion, separate flat sacs in stacks mean a chloroplast. To name a plastid in a task, use its color and job: green and photosynthesis, colored without photosynthesis, or colorless storage. To argue for endosymbiosis, list the features shared with bacteria: circular DNA, 70S ribosomes, division in two and two membranes.",
+			"mistakes": "Potato tubers left on a sunny windowsill turned green. Explain why. Step 1: cells of the tuber contain leucoplasts that store starch. Step 2: light starts the formation of chlorophyll and thylakoids in them. Step 3: the leucoplasts turn into chloroplasts, so the tuber looks green. Green potatoes also build up the poisonous substance solanine, so do not eat them: store potatoes in the dark. Try it: which change of plastids makes a ripening tomato turn red? (Answer: chloroplasts turn into chromoplasts.)",
+			"practice": "Not every eukaryotic cell has typical mitochondria: mature mammalian red blood cells lose them, and some parasitic protists have only greatly reduced forms. Plant roots have no chloroplasts in the dark soil. Not all color comes from plastids: many blue, violet and red colors come from pigments in the cell sap of vacuoles. Common mistakes: saying that plant cells have chloroplasts instead of mitochondria; that mitochondria produce energy from nothing, while they only transfer energy from organic substances to ATP; and that the organelles can live outside the cell, although they depend on nuclear genes.",
+			"related": "Prokaryotic and Eukaryotic Cells (#16); Cellular Respiration (#28); Photosynthesis: the Light-Dependent Reactions (#29)"
+		},
+		"ua": {
+			"idea": "Обидві органели описали мікроскопісти XIX століття. Андреас Шімпер розрізнив типи пластид у 1880-х роках, а назва «мітохондрія» з’явилася наприкінці того століття. На початку XX століття Костянтин Мережковський припустив, що пластиди походять від колись вільноживучих організмів. У цій ідеї довго сумнівалися, доки 1967 року Лінн Маргуліс не навела вагомих аргументів. Пізніше її підтвердило порівняння ДНК.",
+			"rules": "Мітохондрія має гладку зовнішню мембрану та внутрішню мембрану, складчасту у вигляді крист. Внутрішній простір називають матриксом. Складки дають велику поверхню для білків, що утворюють АТФ, тому клітини з великими потребами в енергії, наприклад клітини серцевого м’яза, мають багато мітохондрій із густими кристами. Хлоропласт також оточений двома мембранами. Усередині міститься строма, рідке середовище з третьою мембранною системою: плоскими мішечками тилакоїдами, складеними в грани. Мембрани тилакоїдів містять хлорофіл і дають велику поверхню для вловлювання світла. У стромі утворюються вуглеводи.",
+			"method": "Матрикс: внутрішній вміст мітохондрії. Криста: складка її внутрішньої мембрани. Строма: внутрішній вміст хлоропласта. Тилакоїд: плоский мембранний мішечок; грана: стопка тилакоїдів. Є три основні типи пластид. Хлоропласти зелені та здійснюють фотосинтез. Хромопласти містять каротиноїди й надають жовтого, оранжевого чи червоного кольору багатьом плодам, пелюсткам і кореням, наприклад моркви. Лейкопласти безбарвні й запасають речовини, наприклад крохмаль у бульбах картоплі. Пластиди можуть переходити з одного типу в інший: на світлі лейкопласти бульби картоплі стають хлоропластами, а під час достигання помідора хлоропласти стають хромопластами. Мітохондрії та пластиди містять кільцеву ДНК і 70S-рибосоми й розмножуються поділом. Їх називають напівавтономними, бо більшість їхніх білків закодовано генами ядра. Теорія ендосимбіозу стверджує, що мітохондрії походять від аеробних бактерій, а пластиди від ціанобактерій, яких поглинули предкові клітини і які залишилися в них як партнери.",
+			"example": "На схемі знайдіть подвійну мембрану, а потім погляньте всередину: складки внутрішньої мембрани означають мітохондрію, а окремі плоскі мішечки в стопках означають хлоропласт. Щоб назвати пластиду в задачі, зважайте на колір і функцію: зелена та здійснює фотосинтез, забарвлена без фотосинтезу чи безбарвна запасальна. Щоб довести ендосимбіоз, перелічіть спільні з бактеріями ознаки: кільцева ДНК, 70S-рибосоми, поділ надвоє та дві мембрани.",
+			"mistakes": "Бульби картоплі, залишені на сонячному підвіконні, позеленіли. Поясніть чому. Крок 1: клітини бульби містять лейкопласти, що запасають крохмаль. Крок 2: світло запускає в них утворення хлорофілу й тилакоїдів. Крок 3: лейкопласти перетворюються на хлоропласти, тому бульба стає зеленою. У зеленій картоплі також накопичується отруйна речовина соланін, тому не їжте її й зберігайте картоплю в темряві. Спробуйте самі: яке перетворення пластид спричиняє почервоніння помідора під час достигання? (Відповідь: хлоропласти перетворюються на хромопласти.)",
+			"practice": "Не кожна еукаріотична клітина має типові мітохондрії: зрілі еритроцити ссавців втрачають їх, а деякі паразитичні найпростіші мають лише дуже спрощені форми. Корені рослин у темному ґрунті не мають хлоропластів. Не все забарвлення створюють пластиди: багато синіх, фіолетових і червоних кольорів дають пігменти клітинного соку вакуоль. Типові помилки: казати, що рослинні клітини мають хлоропласти замість мітохондрій; що мітохондрії створюють енергію з нічого, хоча вони лише передають енергію органічних речовин в АТФ; і що ці органели можуть жити поза клітиною, хоча вони залежать від генів ядра.",
+			"related": "Прокаріотичні та еукаріотичні клітини (#16); Клітинне дихання: цикл Кребса і дихальний ланцюг (#28); Фотосинтез: світлова фаза (#29)"
+		}
+	}
+}

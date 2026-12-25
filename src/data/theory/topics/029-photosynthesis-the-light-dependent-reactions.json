@@ -1,0 +1,52 @@
+{
+	"n": 29,
+	"slug": "029-photosynthesis-the-light-dependent-reactions",
+	"title": {
+		"en": "Photosynthesis: the Light-Dependent Reactions",
+		"ua": "Фотосинтез: світлова фаза"
+	},
+	"short": {
+		"en": "The light-dependent reactions are the first stage of photosynthesis. In the thylakoid membranes of chloroplasts, chlorophyll absorbs light, water is split, oxygen is released, and energy is stored in ATP and NADPH for making sugars. The bubbles on a water plant in bright light are rich in this oxygen. Remember that the oxygen comes from water, not from carbon dioxide.",
+		"ua": "Світлова фаза є першим етапом фотосинтезу. У мембранах тилакоїдів хлоропластів хлорофіл поглинає світло, вода розщеплюється, виділяється кисень, а енергія запасається в АТФ і НАДФН для утворення вуглеводів. Бульбашки на водяній рослині за яскравого світла багаті на цей кисень. Пам’ятайте, що кисень походить із води, а не з вуглекислого газу."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key terms and processes",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові поняття та процеси",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In the 1770s Joseph Priestley found that plants restore air spoiled by a burning candle, and Jan Ingenhousz showed that they do this only in light. In the 1930s Cornelis van Niel, comparing bacteria, suggested that the oxygen of plants comes from water. In 1941 Samuel Ruben and Martin Kamen confirmed this using the heavy oxygen isotope ¹⁸O.",
+			"rules": "Pigments in the thylakoid membranes are gathered into two complexes, photosystem II and photosystem I. When they absorb light, special chlorophyll molecules give away excited electrons. Photosystem II replaces its lost electrons by splitting water: 2H₂O → 4H⁺ + 4e⁻ + O₂. This is photolysis. The electrons pass along a chain of carriers to photosystem I, and part of their energy pumps protons into the space inside the thylakoid. Photosystem I excites the electrons again, and they reduce NADP⁺ to NADPH. The protons flow out to the stroma through ATP synthase, which makes ATP from ADP and phosphate. Oxygen leaves the cell or is used in respiration.",
+			"method": "Chlorophyll a: the main pigment. Chlorophyll b and carotenoids (orange carotenes and yellow xanthophylls) are accessory pigments: they widen the range of light that can be used and pass the energy on; carotenoids also protect against excess light. Chlorophylls absorb mostly red and blue light and reflect much of the green, so leaves look green. Photosystem: a complex of proteins and pigments that collects light. Photolysis: splitting of water with the help of light. NADPH: a carrier of hydrogen and electrons (Ukrainian textbooks write НАДФ·Н₂ or НАДФН). Products of this stage: ATP, NADPH and O₂. The overall equation of the whole photosynthesis is 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, using light energy and chlorophyll. Written in more detail: 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O.",
+			"example": "In a task, sort substances into what enters and what leaves the light stage: water, NADP⁺, ADP and phosphate enter; oxygen, NADPH and ATP leave. Carbon dioxide and glucose belong to the next stage. For calculations use the photolysis equation: each molecule of O₂ requires 2 molecules of water and releases 4 electrons. You can watch the process at home: count gas bubbles from a water plant at different distances from a lamp.",
+			"mistakes": "How many water molecules must be split to release 12 molecules of O₂, and how many electrons will be freed? Step 1: by the equation 2H₂O → 4H⁺ + 4e⁻ + O₂, one O₂ needs 2 water molecules. Step 2: 12 × 2 = 24 water molecules. Step 3: 12 × 4 = 48 electrons. Try it: how many O₂ molecules come from splitting 18 water molecules? (Answer: 9.)",
+			"practice": "Not all photosynthesis releases oxygen: green and purple sulfur bacteria use hydrogen sulfide or other donors instead of water. Cyanobacteria have no chloroplasts, yet carry out the light stage on their own thylakoid membranes. The description here leaves out cyclic electron flow, which gives ATP without NADPH and oxygen. Common mistakes: saying that the released oxygen comes from CO₂; placing this stage in the stroma, although its reactions run on thylakoid membranes; and confusing NADPH of photosynthesis with NADH of respiration.",
+			"related": "Mitochondria and Plastids (#21); Photosynthesis: the Light-Independent Reactions and Limiting Factors (#30); Cellular Respiration (#28); The Leaf (#84)"
+		},
+		"ua": {
+			"idea": "У 1770-х роках Джозеф Прістлі виявив, що рослини відновлюють повітря, зіпсоване горінням свічки, а Ян Інгенгауз показав, що вони роблять це лише на світлі. У 1930-х роках Корнеліс ван Ніль, порівнюючи бактерії, припустив, що кисень рослин походить із води. 1941 року Семюел Рубен і Мартін Кеймен підтвердили це за допомогою важкого ізотопу Оксигену ¹⁸O.",
+			"rules": "Пігменти в мембранах тилакоїдів об’єднані у два комплекси, фотосистему II та фотосистему I. Поглинаючи світло, особливі молекули хлорофілу віддають збуджені електрони. Фотосистема II поповнює втрачені електрони, розщеплюючи воду: 2H₂O → 4H⁺ + 4e⁻ + O₂. Це фотоліз. Електрони передаються ланцюгом переносників до фотосистеми I, а частина їхньої енергії перекачує протони всередину тилакоїда. Фотосистема I знову збуджує електрони, і вони відновлюють НАДФ⁺ до НАДФН. Протони виходять у строму крізь АТФ-синтазу, яка утворює АТФ з АДФ і фосфату. Кисень залишає клітину або використовується в диханні.",
+			"method": "Хлорофіл a: головний пігмент. Хлорофіл b і каротиноїди (оранжеві каротини та жовті ксантофіли) є допоміжними пігментами: вони розширюють діапазон придатного світла й передають енергію далі; каротиноїди також захищають від надмірного освітлення. Хлорофіли поглинають переважно червоне та синє світло й відбивають значну частину зеленого, тому листки здаються зеленими. Фотосистема: комплекс білків і пігментів, що вловлює світло. Фотоліз: розщеплення води за участю світла. НАДФН: переносник Гідрогену та електронів (у підручниках пишуть також НАДФ·Н₂). Продукти цієї фази: АТФ, НАДФН і O₂. Сумарне рівняння всього фотосинтезу: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂, з використанням енергії світла та за участю хлорофілу. Докладніше: 6CO₂ + 12H₂O → C₆H₁₂O₆ + 6O₂ + 6H₂O.",
+			"example": "У задачі розподіліть речовини на ті, що вступають у світлову фазу, і ті, що виходять із неї: вступають вода, НАДФ⁺, АДФ і фосфат; виходять кисень, НАДФН і АТФ. Вуглекислий газ і глюкоза належать до наступної фази. Для обчислень користуйтеся рівнянням фотолізу: на кожну молекулу O₂ потрібні 2 молекули води й вивільняються 4 електрони. Процес можна спостерігати вдома: рахуйте бульбашки газу від водяної рослини на різній відстані від лампи.",
+			"mistakes": "Скільки молекул води треба розщепити, щоб виділилося 12 молекул O₂, і скільки електронів вивільниться? Крок 1: за рівнянням 2H₂O → 4H⁺ + 4e⁻ + O₂ на одну молекулу O₂ потрібні 2 молекули води. Крок 2: 12 × 2 = 24 молекули води. Крок 3: 12 × 4 = 48 електронів. Спробуйте самі: скільки молекул O₂ утвориться під час розщеплення 18 молекул води? (Відповідь: 9.)",
+			"practice": "Не всякий фотосинтез супроводжується виділенням кисню: зелені та пурпурові сіркобактерії використовують замість води сірководень або інші донори. Ціанобактерії не мають хлоропластів, але здійснюють світлову фазу на власних тилакоїдних мембранах. Тут не описано циклічний рух електронів, який дає АТФ без НАДФН і кисню. Типові помилки: казати, що кисень виділяється з CO₂; розміщувати цю фазу в стромі, хоча її реакції відбуваються на мембранах тилакоїдів; плутати НАДФН фотосинтезу з НАДН дихання.",
+			"related": "Двомембранні органели: мітохондрії та пластиди (#21); Фотосинтез: темнова фаза та чинники, що на нього впливають (#30); Клітинне дихання: цикл Кребса і дихальний ланцюг (#28); Листок (#84)"
+		}
+	}
+}

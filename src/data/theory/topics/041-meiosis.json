@@ -1,0 +1,52 @@
+{
+	"n": 41,
+	"slug": "041-meiosis",
+	"title": {
+		"en": "Meiosis",
+		"ua": "Мейоз"
+	},
+	"short": {
+		"en": "Meiosis is two successive divisions after a single copying of DNA. From one diploid cell it gives four haploid cells that differ genetically. In humans it produces sperm and eggs with 23 chromosomes, so fertilization restores 46. This mixing is one reason why brothers and sisters do not look exactly alike. Remember: homologous chromosomes separate in the first division, sister chromatids in the second.",
+		"ua": "Мейозом називають два послідовні поділи після одного подвоєння ДНК. З однієї диплоїдної клітини утворюються чотири гаплоїдні, генетично різні. У людини так виникають сперматозоїди та яйцеклітини з 23 хромосомами, тому запліднення відновлює 46. Це перемішування є однією з причин, чому брати й сестри не бувають цілком однаковими. Пам’ятайте: гомологічні хромосоми розходяться в першому поділі, а сестринські хроматиди в другому."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key terms and processes",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові поняття та процеси",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In 1883 the Belgian biologist Edouard Van Beneden showed in a roundworm that the egg and sperm each bring half the chromosome number of the body cells. August Weismann argued that a special reducing division must therefore exist, and microscopists then described it. The name meiosis, from the Greek for \"lessening\", was introduced in 1905.",
+			"rules": "Before meiosis DNA is copied once (2n4c). In prophase I homologous chromosomes, one from each parent, pair along their length (conjugation) and may exchange matching segments (crossing over). In metaphase I the pairs line up at the equator, each pair turned to the poles at random. In anaphase I homologs separate, but sister chromatids stay together. Telophase I gives two cells with n2c. No DNA copying follows. In prophase II a new spindle forms, in metaphase II chromosomes line up singly, in anaphase II sister chromatids separate, and telophase II gives four cells with nc.",
+			"method": "n is the number of chromosomes in one set, c the amount of DNA in one set. Homologous chromosomes: a pair of the same size and gene positions, possibly carrying different alleles. Bivalent: two paired homologs, four chromatids. By stage: prophase I and metaphase I 2n4c; anaphase I 2n4c in the cell (n2c at each pole); after division I n2c; prophase II and metaphase II n2c; anaphase II 2n2c in the cell (nc at each pole); after division II nc. Independent assortment gives 2ⁿ chromosome combinations in gametes without counting crossing over: for humans 2²³, over 8 million. In human males one cell gives four sperm; in females one egg and small polar bodies that die. In plants meiosis produces spores. Nondisjunction: chromosomes fail to separate, so gametes get one too many (n + 1) or one too few (n − 1).",
+			"example": "To tell the divisions apart, look at what moves to the poles. Whole two-chromatid chromosomes with pairs splitting: anaphase I. Single chromatids, in a cell with half the number of chromosomes: anaphase II. For gamete variety count the pairs n and calculate 2ⁿ. For nondisjunction, find which division failed: in division I all four cells are abnormal; in one cell of division II two cells are normal, one is n + 1 and one is n − 1.",
+			"mistakes": "A fruit fly has 2n = 8. How many different chromosome sets can its gametes have without crossing over, and what are n and c after each division? There are 4 pairs, so 2⁴ = 16 combinations. After division I each cell has 4 chromosomes of two chromatids (n2c). After division II each of the four cells has 4 single-chromatid chromosomes (nc). Try it: how many combinations are possible for 2n = 6? (Answer: 2³ = 8.)",
+			"practice": "Crossing over does not happen everywhere equally, and in male fruit flies it is normally absent. Some organisms, such as many fungi, undergo meiosis right after fertilization, so their adult cells are haploid. Nondisjunction of chromosome 21 usually leads to Down syndrome (47 chromosomes in body cells); sex chromosome errors can give Klinefelter syndrome (XXY) or Turner syndrome (one X). Meiosis keeps the chromosome number constant across generations and creates variety. Common mistakes: saying DNA is copied before both divisions, believing that exchange between identical sister chromatids creates new combinations, and saying chromatids separate in anaphase I.",
+			"related": "Mitosis (#40); Mutations and Their Types (#61); Dihybrid Cross and Independent Assortment (#51)"
+		},
+		"ua": {
+			"idea": "У 1883 році бельгійський біолог Едуард ван Бенеден показав на круглому черві, що яйцеклітина й сперматозоїд приносять по половині кількості хромосом соматичних клітин. Август Вейсман дійшов висновку, що мусить існувати особливий редукційний поділ, і згодом мікроскопісти його описали. Назву «мейоз», від грецького слова «зменшення», запровадили 1905 року.",
+			"rules": "Перед мейозом ДНК подвоюється один раз (2n4c). У профазі I гомологічні хромосоми, одна від матері, друга від батька, сполучаються по всій довжині (кон’югація) і можуть обмінюватися відповідними ділянками (кросинговер). У метафазі I пари вишиковуються по екватору, причому кожна повертається до полюсів випадково. В анафазі I розходяться гомологи, а сестринські хроматиди залишаються разом. Телофаза I дає дві клітини з набором n2c. Подвоєння ДНК після цього не відбувається. У профазі II формується нове веретено, у метафазі II хромосоми стають по одній у ряд, в анафазі II розходяться сестринські хроматиди, а телофаза II дає чотири клітини з набором nc.",
+			"method": "n означає кількість хромосом в одному наборі, c кількість ДНК в одному наборі. Гомологічні хромосоми: пара однакових за розміром і розташуванням генів хромосом, які можуть нести різні алелі. Бівалент: два сполучені гомологи, чотири хроматиди. За стадіями: профаза I та метафаза I 2n4c; анафаза I 2n4c у клітині (n2c біля кожного полюса); після поділу I n2c; профаза II та метафаза II n2c; анафаза II 2n2c у клітині (nc біля кожного полюса); після поділу II nc. Незалежне розходження хромосом дає 2ⁿ комбінацій у гаметах без урахування кросинговеру: у людини 2²³, понад 8 мільйонів. У чоловіків з однієї клітини утворюються чотири сперматозоїди, у жінок одна яйцеклітина та дрібні полярні тільця, що гинуть. У рослин мейозом утворюються спори. Нерозходження хромосом: вони не розділяються, тому гамети отримують зайву хромосому (n + 1) або нестачу однієї (n − 1).",
+			"example": "Щоб розрізнити поділи, дивіться, що рухається до полюсів. Цілі двохроматидні хромосоми, причому пари розділяються: анафаза I. Окремі хроматиди в клітині з удвічі меншою кількістю хромосом: анафаза II. Для різноманіття гамет порахуйте пари n і обчисліть 2ⁿ. Для нерозходження з’ясуйте, який поділ порушився: якщо перший, аномальні всі чотири клітини; якщо в одній клітині другого, дві клітини нормальні, одна n + 1 і одна n − 1.",
+			"mistakes": "У плодової мушки 2n = 8. Скільки різних наборів хромосом можуть мати її гамети без кросинговеру та які n і c після кожного поділу? Пар 4, отже, 2⁴ = 16 комбінацій. Після поділу I кожна клітина має 4 двохроматидні хромосоми (n2c). Після поділу II кожна з чотирьох клітин має 4 однохроматидні хромосоми (nc). Спробуйте самі: скільки комбінацій можливо за 2n = 6? (Відповідь: 2³ = 8.)",
+			"practice": "Кросинговер відбувається не всюди однаково, а в самців плодової мушки його зазвичай немає. У деяких організмів, зокрема багатьох грибів, мейоз відбувається одразу після запліднення, тому клітини дорослого організму гаплоїдні. Нерозходження 21-ї хромосоми зазвичай спричиняє синдром Дауна (47 хромосом у соматичних клітинах); порушення щодо статевих хромосом можуть дати синдром Клайнфельтера (XXY) або синдром Шерешевського–Тернера (одна X-хромосома). Мейоз зберігає сталу кількість хромосом у поколіннях і створює різноманіття. Типові помилки: вважати, що ДНК подвоюється перед обома поділами, вважати, що нові поєднання алелів дає обмін між однаковими сестринськими хроматидами та стверджувати, що хроматиди розходяться в анафазі I.",
+			"related": "Мітоз (#40); Мутаційна мінливість. Типи мутацій (#61); Дигібридне схрещування. Третій закон Менделя (#51)"
+		}
+	}
+}

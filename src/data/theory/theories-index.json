@@ -1,0 +1,242 @@
+[
+	{
+		"n": 1,
+		"slug": "001-what-life-is-properties-of-living-systems",
+		"title": {
+			"en": "What Life Is: Properties of Living Systems",
+			"ua": "Що таке життя: властивості живих систем"
+		}
+	},
+	{
+		"n": 9,
+		"slug": "009-proteins-structure-and-levels-of-organization",
+		"title": {
+			"en": "Proteins: Structure and Levels of Organization",
+			"ua": "Білки: будова та рівні організації"
+		}
+	},
+	{
+		"n": 11,
+		"slug": "011-enzymes",
+		"title": {
+			"en": "Enzymes",
+			"ua": "Ферменти"
+		}
+	},
+	{
+		"n": 12,
+		"slug": "012-nucleic-acids-dna-and-rna",
+		"title": {
+			"en": "Nucleic Acids: DNA and RNA",
+			"ua": "Нуклеїнові кислоти: ДНК і РНК"
+		}
+	},
+	{
+		"n": 15,
+		"slug": "015-cell-theory",
+		"title": {
+			"en": "Cell Theory",
+			"ua": "Клітинна теорія"
+		}
+	},
+	{
+		"n": 16,
+		"slug": "016-prokaryotic-and-eukaryotic-cells",
+		"title": {
+			"en": "Prokaryotic and Eukaryotic Cells",
+			"ua": "Прокаріотичні та еукаріотичні клітини"
+		}
+	},
+	{
+		"n": 21,
+		"slug": "021-mitochondria-and-plastids",
+		"title": {
+			"en": "Mitochondria and Plastids",
+			"ua": "Двомембранні органели: мітохондрії та пластиди"
+		}
+	},
+	{
+		"n": 28,
+		"slug": "028-cellular-respiration",
+		"title": {
+			"en": "Cellular Respiration",
+			"ua": "Клітинне дихання: цикл Кребса і дихальний ланцюг"
+		}
+	},
+	{
+		"n": 29,
+		"slug": "029-photosynthesis-the-light-dependent-reactions",
+		"title": {
+			"en": "Photosynthesis: the Light-Dependent Reactions",
+			"ua": "Фотосинтез: світлова фаза"
+		}
+	},
+	{
+		"n": 30,
+		"slug": "030-photosynthesis-the-light-independent-reactions-and-limiting-facto",
+		"title": {
+			"en": "Photosynthesis: the Light-Independent Reactions and Limiting Factors",
+			"ua": "Фотосинтез: темнова фаза та чинники, що на нього впливають"
+		}
+	},
+	{
+		"n": 37,
+		"slug": "037-translation-and-protein-biosynthesis",
+		"title": {
+			"en": "Translation and Protein Biosynthesis",
+			"ua": "Трансляція. Біосинтез білка"
+		}
+	},
+	{
+		"n": 40,
+		"slug": "040-mitosis",
+		"title": {
+			"en": "Mitosis",
+			"ua": "Мітоз"
+		}
+	},
+	{
+		"n": 41,
+		"slug": "041-meiosis",
+		"title": {
+			"en": "Meiosis",
+			"ua": "Мейоз"
+		}
+	},
+	{
+		"n": 46,
+		"slug": "046-basic-concepts-of-genetics",
+		"title": {
+			"en": "Basic Concepts of Genetics",
+			"ua": "Основні поняття генетики"
+		}
+	},
+	{
+		"n": 48,
+		"slug": "048-mendels-first-and-second-laws",
+		"title": {
+			"en": "Mendel's First and Second Laws",
+			"ua": "Перший і другий закони Менделя. Моногібридне схрещування"
+		}
+	},
+	{
+		"n": 51,
+		"slug": "051-dihybrid-cross-and-independent-assortment",
+		"title": {
+			"en": "Dihybrid Cross and Independent Assortment",
+			"ua": "Дигібридне схрещування. Третій закон Менделя"
+		}
+	},
+	{
+		"n": 61,
+		"slug": "061-mutations-and-their-types",
+		"title": {
+			"en": "Mutations and Their Types",
+			"ua": "Мутаційна мінливість. Типи мутацій"
+		}
+	},
+	{
+		"n": 70,
+		"slug": "070-viruses-structure-and-replication",
+		"title": {
+			"en": "Viruses: Structure and Replication",
+			"ua": "Віруси: будова та відтворення"
+		}
+	},
+	{
+		"n": 72,
+		"slug": "072-bacteria-structure-and-life-processes",
+		"title": {
+			"en": "Bacteria: Structure and Life Processes",
+			"ua": "Бактерії: будова та життєдіяльність"
+		}
+	},
+	{
+		"n": 84,
+		"slug": "084-the-leaf",
+		"title": {
+			"en": "The Leaf",
+			"ua": "Листок"
+		}
+	},
+	{
+		"n": 88,
+		"slug": "088-pollination-and-double-fertilization",
+		"title": {
+			"en": "Pollination and Double Fertilization",
+			"ua": "Запилення та подвійне запліднення"
+		}
+	},
+	{
+		"n": 112,
+		"slug": "112-mammals",
+		"title": {
+			"en": "Mammals",
+			"ua": "Ссавці"
+		}
+	},
+	{
+		"n": 122,
+		"slug": "122-blood-composition-and-functions",
+		"title": {
+			"en": "Blood: Composition and Functions",
+			"ua": "Кров: склад і функції"
+		}
+	},
+	{
+		"n": 125,
+		"slug": "125-the-heart-and-the-cardiac-cycle",
+		"title": {
+			"en": "The Heart and the Cardiac Cycle",
+			"ua": "Серце. Серцевий цикл"
+		}
+	},
+	{
+		"n": 129,
+		"slug": "129-innate-and-adaptive-immunity",
+		"title": {
+			"en": "Innate and Adaptive Immunity",
+			"ua": "Імунітет: неспецифічний і специфічний"
+		}
+	},
+	{
+		"n": 134,
+		"slug": "134-digestion-in-the-intestines-liver-and-pancreas",
+		"title": {
+			"en": "Digestion in the Intestines, Liver and Pancreas",
+			"ua": "Травлення в кишечнику. Печінка і підшлункова залоза"
+		}
+	},
+	{
+		"n": 152,
+		"slug": "152-biotic-interactions",
+		"title": {
+			"en": "Biotic Interactions",
+			"ua": "Біотичні зв’язки"
+		}
+	},
+	{
+		"n": 154,
+		"slug": "154-food-chains-food-webs-and-trophic-levels",
+		"title": {
+			"en": "Food Chains, Food Webs and Trophic Levels",
+			"ua": "Ланцюги живлення, трофічні рівні та трофічні сітки"
+		}
+	},
+	{
+		"n": 171,
+		"slug": "171-natural-selection-and-its-forms",
+		"title": {
+			"en": "Natural Selection and Its Forms",
+			"ua": "Природний добір і його форми"
+		}
+	},
+	{
+		"n": 175,
+		"slug": "175-evidence-for-evolution",
+		"title": {
+			"en": "Evidence for Evolution",
+			"ua": "Докази еволюції"
+		}
+	}
+]

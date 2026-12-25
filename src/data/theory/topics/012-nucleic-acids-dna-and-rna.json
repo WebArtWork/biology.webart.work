@@ -1,0 +1,52 @@
+{
+	"n": 12,
+	"slug": "012-nucleic-acids-dna-and-rna",
+	"title": {
+		"en": "Nucleic Acids: DNA and RNA",
+		"ua": "Нуклеїнові кислоти: ДНК і РНК"
+	},
+	"short": {
+		"en": "Nucleic acids are chains of nucleotides that store and use hereditary information. DNA is usually a double helix: two chains held together by the base pairs A–T and G–C. RNA is usually a single chain with uracil (U) instead of thymine. In your cells DNA keeps the instructions, and RNA copies and helps to read them when proteins are built. Pairing rules hold only for complementary strands.",
+		"ua": "Нуклеїнові кислоти є ланцюгами нуклеотидів, що зберігають і реалізують спадкову інформацію. ДНК зазвичай має вигляд подвійної спіралі: два ланцюги, з’єднані парами основ A–T і G–C. РНК зазвичай складається з одного ланцюга та містить урацил (U) замість тиміну. У ваших клітинах ДНК зберігає інструкції, а РНК копіює їх і допомагає читати під час побудови білків. Правила парування діють лише для комплементарних ланцюгів."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key terms and processes",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові поняття та процеси",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In 1869 Friedrich Miescher isolated from cell nuclei a substance he called nuclein. Around 1950 Erwin Chargaff found that in DNA the amount of adenine equals that of thymine, and guanine equals cytosine. In 1953 James Watson and Francis Crick proposed the double helix model, using X-ray data obtained by Rosalind Franklin and Maurice Wilkins and their colleagues.",
+			"rules": "A nucleotide has three parts: a nitrogenous base, a five-carbon sugar and a phosphate group. Sugars and phosphates of neighboring nucleotides join into a strong backbone, and the order of bases carries the information. In DNA two chains run in opposite directions and twist around a common axis. The bases face inward and pair by hydrogen bonds: A with T (two bonds) and G with C (three bonds). This complementarity lets each strand serve as a template for rebuilding the other.",
+			"method": "DNA contains deoxyribose and the bases adenine, thymine, guanine and cytosine. RNA contains ribose and uracil instead of thymine. Chargaff's rules for double-stranded DNA: A = T, G = C, so A + G = T + C = 50 %. Messenger RNA (mRNA) carries a copy of a gene to the ribosome. Transfer RNA (tRNA) brings amino acids. Ribosomal RNA (rRNA) builds the ribosome together with proteins and is the most abundant RNA in a cell. The distance between neighboring base pairs is 0.34 nm, one turn of the helix holds about 10 pairs (3.4 nm), and its diameter is about 2 nm. Most DNA of eukaryotes lies in the nucleus, with small molecules in mitochondria and chloroplasts.",
+			"example": "To write a complementary DNA strand, replace A with T, T with A, G with C and C with G. For RNA made on a DNA template, pair A with U, T with A, G with C and C with G. In percentage tasks use Chargaff's rules for both strands together. For length, multiply the number of base pairs (not of nucleotides) by 0.34 nm. To tell DNA from RNA in a description, look for thymine or uracil, the sugar and the number of strands.",
+			"mistakes": "A double-stranded DNA fragment has 1500 base pairs, and 18 % of its nucleotides are adenine. Find the number of each nucleotide, the length and the number of hydrogen bonds. Step 1: there are 3000 nucleotides. Step 2: A = T = 18 %, that is 540 each. Step 3: G = C = (100 − 36) / 2 = 32 %, that is 960 each. Step 4: length is 1500 × 0.34 = 510 nm. Step 5: hydrogen bonds are 540 × 2 + 960 × 3 = 3960. Try it: DNA has 22 % guanine; what is the percentage of adenine? (Answer: 28 %, because G = C = 22 % and A = T = 56 / 2.)",
+			"practice": "Chargaff's equalities apply to double-stranded DNA, not to a single chain or to most RNA. Some viruses have single-stranded DNA or double-stranded RNA. Parts of one RNA molecule can pair with each other, which gives tRNA its folded shape. Common mistakes: putting thymine into RNA; multiplying the number of nucleotides by 0.34 nm instead of base pairs; thinking that hydrogen bonds join neighboring nucleotides of one chain, although these are joined covalently through sugar and phosphate.",
+			"related": "Proteins: Structure and Levels of Organization (#9); Translation and Protein Biosynthesis (#37); Mutations and Their Types (#61)"
+		},
+		"ua": {
+			"idea": "1869 року Фрідріх Мішер виділив із ядер клітин речовину, яку назвав нуклеїном. Близько 1950 року Ервін Чаргафф установив, що в ДНК кількість аденіну дорівнює кількості тиміну, а кількість гуаніну дорівнює кількості цитозину. 1953 року Джеймс Уотсон і Френсіс Крік запропонували модель подвійної спіралі, скориставшись рентгенівськими даними Розалінд Франклін, Моріса Вілкінса та їхніх колег.",
+			"rules": "Нуклеотид складається з трьох частин: нітрогенистої основи, п’ятикарбонового цукру (пентози) та залишку фосфатної кислоти. Цукри й фосфати сусідніх нуклеотидів утворюють міцний кістяк, а порядок основ несе інформацію. У ДНК два ланцюги напрямлені протилежно й закручені навколо спільної осі. Основи повернуті досередини й паруються водневими зв’язками: A з T (два зв’язки), G з C (три зв’язки). Завдяки цій комплементарності кожен ланцюг може бути матрицею для відновлення другого.",
+			"method": "ДНК містить дезоксирибозу та основи аденін, тимін, гуанін і цитозин. РНК містить рибозу та урацил замість тиміну. Правила Чаргаффа для дволанцюгової ДНК: A = T, G = C, тому A + G = T + C = 50 %. Інформаційна, або матрична РНК (іРНК) переносить копію гена до рибосоми. Транспортна РНК (тРНК) доставляє амінокислоти. Рибосомна РНК (рРНК) разом із білками утворює рибосому і є найчисленнішою РНК клітини. Відстань між сусідніми парами основ дорівнює 0,34 нм, один виток спіралі містить близько 10 пар (3,4 нм), а її діаметр близько 2 нм. Основна частина ДНК еукаріотів міститься в ядрі, невеликі молекули є також у мітохондріях і хлоропластах.",
+			"example": "Щоб записати комплементарний ланцюг ДНК, замініть A на T, T на A, G на C і C на G. Для РНК, синтезованої на матриці ДНК, паруйте A з U, T з A, G з C і C з G. У задачах на відсотки застосовуйте правила Чаргаффа для обох ланцюгів разом. Щоб знайти довжину, помножте кількість пар основ (а не нуклеотидів) на 0,34 нм. Щоб відрізнити ДНК від РНК за описом, зверніть увагу на тимін чи урацил, цукор і кількість ланцюгів.",
+			"mistakes": "Фрагмент дволанцюгової ДНК містить 1500 пар основ, і 18 % нуклеотидів припадає на аденін. Знайдіть кількість кожного нуклеотиду, довжину й число водневих зв’язків. Крок 1: усього нуклеотидів 3000. Крок 2: A = T = 18 %, тобто по 540. Крок 3: G = C = (100 − 36) / 2 = 32 %, тобто по 960. Крок 4: довжина 1500 × 0,34 = 510 нм. Крок 5: водневих зв’язків 540 × 2 + 960 × 3 = 3960. Спробуйте самі: ДНК містить 22 % гуаніну; який відсоток аденіну? (Відповідь: 28 %, бо G = C = 22 %, а A = T = 56 / 2.)",
+			"practice": "Рівності Чаргаффа справджуються для дволанцюгової ДНК, а не для одного ланцюга чи більшості РНК. Деякі віруси мають одноланцюгову ДНК або дволанцюгову РНК. Ділянки однієї молекули РНК можуть паруватися між собою, що й надає тРНК складчастої форми. Типові помилки: записувати тимін у РНК; множити на 0,34 нм кількість нуклеотидів замість пар; вважати, що водневі зв’язки з’єднують сусідні нуклеотиди одного ланцюга, хоча ті сполучені ковалентно через цукор і фосфат.",
+			"related": "Білки: будова та рівні організації (#9); Трансляція. Біосинтез білка (#37); Мутаційна мінливість. Типи мутацій (#61)"
+		}
+	}
+}

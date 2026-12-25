@@ -1,0 +1,52 @@
+{
+	"n": 11,
+	"slug": "011-enzymes",
+	"title": {
+		"en": "Enzymes",
+		"ua": "Ферменти"
+	},
+	"short": {
+		"en": "Enzymes are biological catalysts, mostly proteins, that speed up reactions in cells and are not used up. Each one has an active site that fits particular substrates, so one enzyme does a narrow job. Amylase in your saliva starts to break starch into sugar while you chew bread. Enzymes work best at a certain temperature and pH, and strong heat destroys their shape for good.",
+		"ua": "Ферментами називають біологічні каталізатори, здебільшого білки, що прискорюють реакції в клітинах і не витрачаються. Кожен має активний центр, який відповідає певним субстратам, тому фермент виконує вузьке завдання. Амілаза слини починає розщеплювати крохмаль на цукор, поки ви жуєте хліб. Ферменти найкраще працюють за певних температури та pH, а сильне нагрівання незворотно руйнує їхню форму."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key terms and processes",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові поняття та процеси",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Wilhelm Kühne introduced the word enzyme in the late 1870s. In 1894 Emil Fischer compared an enzyme and its substrate to a lock and key. In 1897 Eduard Buchner showed that yeast extract without living cells still ferments sugar. In 1926 James Sumner crystallized the enzyme urease and showed that it is a protein. In 1958 Daniel Koshland proposed the induced fit model.",
+			"rules": "A reaction needs a starting push of energy called activation energy. An enzyme lowers it, so the reaction runs thousands or millions of times faster at body temperature. The substrate, the substance being changed, binds to the active site, a small pocket formed by the folding of the protein. An enzyme–substrate complex forms, the reaction takes place, the products leave and the enzyme is free to work again. The enzyme does not change which products are possible or the final equilibrium, only the speed.",
+			"method": "Specificity: an enzyme acts on one substrate or a group of similar ones. Lock and key model: the site already matches the substrate. Induced fit model: the site adjusts its shape as the substrate binds. Temperature: the rate rises with warming up to an optimum (about 37–40 °C for many human enzymes), then falls because of denaturation. pH optimum: pepsin works in the acidic stomach (about pH 2), salivary amylase near neutral pH 7, trypsin in the slightly alkaline intestine (about pH 8). Cofactor: a nonprotein helper, such as a metal ion. Coenzyme: an organic cofactor, often made from a vitamin, for example NAD from vitamin B3 and FAD from vitamin B2. Competitive inhibitor: resembles the substrate and occupies the active site. Noncompetitive inhibitor: binds elsewhere and changes the shape of the enzyme.",
+			"example": "In experiment tasks, find the factor that changes and keep the others constant in your reasoning. Low activity in the cold is reversible, loss after boiling is not. If adding more substrate overcomes an inhibitor, it is competitive. In everyday life enzymes are used in washing powders (proteases and lipases), in cheese making (chymosin), in clarifying juice (pectinases) and in medicine: enzyme levels in blood help doctors detect damaged organs, and digestive enzyme preparations are prescribed by a doctor.",
+			"mistakes": "Three test tubes hold starch and saliva. Tube 1 is kept at 0 °C, tube 2 at 37 °C, tube 3 has saliva that was boiled first. Iodine turns blue with starch. After ten minutes which tubes turn blue? Step 1: at 37 °C amylase is active, starch is split, tube 2 does not turn blue. Step 2: at 0 °C the enzyme is very slow, so starch remains and tube 1 turns blue. Step 3: boiling denatured the amylase, so tube 3 turns blue. Try it: tubes 1 and 3 are now warmed to 37 °C; in which will starch disappear? (Answer: only in tube 1, because cold does not destroy the enzyme.)",
+			"practice": "Not all biological catalysts are proteins: some RNA molecules, called ribozymes, also catalyze reactions. Optimum values differ between species, and bacteria of hot springs have heat-stable enzymes. Some poisons, such as cyanide, block vital enzymes, so never handle unknown chemicals. Common mistakes: saying that cold kills or denatures enzymes; saying that the enzyme is used up in the reaction; assuming that all enzymes prefer neutral pH; calling an enzyme living.",
+			"related": "Proteins: Structure and Levels of Organization (#9); Cellular Respiration (#28); Digestion in the Intestines, Liver and Pancreas (#134)"
+		},
+		"ua": {
+			"idea": "Слово «ензим» увів Вільгельм Кюне наприкінці 1870-х років. 1894 року Еміль Фішер порівняв фермент і субстрат із замком та ключем. 1897 року Едуард Бухнер показав, що витяжка з дріжджів без живих клітин усе ще зброджує цукор. 1926 року Джеймс Самнер отримав кристали ферменту уреази й довів, що це білок. 1958 року Деніел Кошленд запропонував модель індукованої відповідності.",
+			"rules": "Щоб реакція почалася, потрібен стартовий поштовх енергії, який називають енергією активації. Фермент знижує її, тому реакція за температури тіла відбувається в тисячі й мільйони разів швидше. Субстрат, тобто речовина, яку перетворюють, зв’язується з активним центром, невеликим заглибленням, утвореним укладанням білка. Виникає фермент-субстратний комплекс, відбувається реакція, продукти відходять, а фермент знову готовий працювати. Фермент не змінює кінцевої рівноваги реакції, а лише її швидкість.",
+			"method": "Специфічність: фермент діє на один субстрат або групу подібних. Модель «ключ і замок»: центр уже відповідає субстрату. Модель індукованої відповідності: центр підлаштовує форму під час зв’язування субстрату. Температура: швидкість зростає з нагріванням до оптимуму (близько 37–40 °C для багатьох ферментів людини), а далі падає через денатурацію. Оптимум pH: пепсин працює в кислому середовищі шлунка (близько pH 2), амілаза слини поблизу нейтрального pH 7, трипсин у слаболужному середовищі кишечника (близько pH 8). Кофактор: небілковий помічник, наприклад йон металу. Коферментом називають органічний кофактор, часто утворений з вітаміну, наприклад НАД з вітаміну B3, а ФАД з вітаміну B2. Конкурентний інгібітор схожий на субстрат і займає активний центр. Неконкурентний інгібітор зв’язується в іншому місці та змінює форму ферменту.",
+			"example": "У задачах про досліди знайдіть чинник, що змінюється, а інші вважайте сталими. Низька активність на холоді оборотна, а втрата після кип’ятіння необоротна. Якщо додавання субстрату долає дію інгібітора, він конкурентний. У побуті ферменти використовують у пральних порошках (протеази й ліпази), у сироварінні (хімозин), для освітлення соків (пектинази) та в медицині: рівень ферментів у крові допомагає лікарям виявити ушкодження органів, а ферментні препарати для травлення призначає лікар.",
+			"mistakes": "У трьох пробірках є крохмаль і слина. Пробірку 1 тримають за 0 °C, пробірку 2 за 37 °C, а в пробірку 3 додали попередньо прокип’ячену слину. Йод із крохмалем дає синє забарвлення. Які пробірки посиніють через десять хвилин? Крок 1: за 37 °C амілаза активна, крохмаль розщеплюється, пробірка 2 не синіє. Крок 2: за 0 °C фермент дуже повільний, крохмаль лишається, пробірка 1 синіє. Крок 3: кип’ятіння денатурувало амілазу, тому пробірка 3 синіє. Спробуйте самі: пробірки 1 і 3 нагріли до 37 °C; у якій крохмаль зникне? (Відповідь: лише в пробірці 1, бо холод не руйнує фермент.)",
+			"practice": "Не всі біологічні каталізатори є білками: деякі молекули РНК, які називають рибозимами, теж каталізують реакції. Оптимальні умови в різних видів різні, а бактерії гарячих джерел мають термостійкі ферменти. Деякі отрути, як-от ціаніди, блокують життєво важливі ферменти, тому не чіпайте невідомі хімічні речовини. Типові помилки: казати, що холод руйнує або денатурує ферменти; вважати, що фермент витрачається під час реакції; гадати, що всім ферментам потрібне нейтральне середовище; називати фермент живим.",
+			"related": "Білки: будова та рівні організації (#9); Клітинне дихання: цикл Кребса і дихальний ланцюг (#28); Травлення в кишечнику. Печінка і підшлункова залоза (#134)"
+		}
+	}
+}

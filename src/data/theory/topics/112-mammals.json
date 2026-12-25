@@ -1,0 +1,52 @@
+{
+	"n": 112,
+	"slug": "112-mammals",
+	"title": {
+		"en": "Mammals",
+		"ua": "Ссавці"
+	},
+	"short": {
+		"en": "Mammals are vertebrates that feed their young with milk from mammary glands. Most have hair, a diaphragm, teeth of different types and a well developed cerebral cortex, and they keep a steady body temperature. A cat, a bat, a dolphin and a kangaroo are all mammals, although they look very different. Do not judge by the way an animal moves: a dolphin swims like a fish but breathes air with lungs and nurses its calf.",
+		"ua": "Ссавці є хребетними, які вигодовують дитинчат молоком із молочних залоз. Більшість із них має волосяний покрив, діафрагму, зуби різних типів і добре розвинену кору великих півкуль, а також сталу температуру тіла. Кіт, кажан, дельфін і кенгуру є ссавцями, хоча дуже різняться на вигляд. Не судіть за способом руху: дельфін плаває, як риба, але дихає повітрям за допомогою легень і вигодовує маля молоком."
+	},
+	"labels": {
+		"en": [
+			"Origin",
+			"Core idea",
+			"Key terms and processes",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Походження",
+			"Основна ідея",
+			"Ключові поняття та процеси",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "People have long hunted and tamed mammals and described their bodies. In 1758 Carl Linnaeus used the name Mammalia, from the Latin word for breast, in his classification. A puzzle remained with the Australian platypus, which has fur and milk and yet seemed to lay eggs. In 1884 the zoologist William Caldwell confirmed that it does lay eggs, showing that not every mammal gives birth to live young.",
+			"rules": "Several features work together. Hair and a layer of fat under the skin keep heat, and sweat glands help to lose it. A four-chambered heart and two separate circulations supply plenty of oxygen, which supports a steady body temperature. The diaphragm, a muscle between the chest and the abdomen, helps to ventilate the lungs. Teeth sit in sockets and differ in shape and task, so food is cut and ground before digestion. The large forebrain has a developed cortex, which allows complex behavior and learning. Mothers feed the young with milk and care for them. Mammals have three tiny bones in the middle ear, and most have an external ear.",
+			"method": "Mammary glands: skin glands that produce milk. Incisors cut, canines hold and tear, premolars and molars grind. The placenta is an organ through which the embryo gets oxygen and nutrients from the mother’s blood and gives off wastes. Monotremes (platypus, echidnas) lay eggs, have no nipples and lick or suck milk from skin patches. Marsupials (kangaroo, koala, opossum) give birth to very small, undeveloped young that continue to grow attached to a nipple, often in a pouch. Placental mammals carry their young in the uterus longer and feed them through a well developed placenta. Main placental orders: rodents (mouse, beaver), the largest order; bats, the only mammals with true flight; insect-eaters (hedgehog, mole, shrew); carnivores (wolf, cat, bear); even-toed ungulates (cow, deer), now often grouped with whales; odd-toed ungulates (horse, rhinoceros); cetaceans (whales, dolphins); lagomorphs (hares, rabbits); primates (lemurs, monkeys, humans).",
+			"example": "To place an animal, first ask whether it has hair and milk glands. Then ask how the young develop: from an egg, in a pouch or through a long stay in the uterus. For a skull, look at the teeth. Large continuously growing incisors, no canines and a wide gap point to a rodent or a lagomorph; large canines point to a carnivore. Observe wild mammals from a distance, and if one bites you, wash the wound and see a doctor at once, because of rabies.",
+			"mistakes": "A skull has in each half of each jaw 1 incisor, 0 canines, 0 premolars and 3 molars. How many teeth are there, and what animal could it be? In one half of one jaw there are 1 + 0 + 0 + 3 = 4 teeth. There are four such halves, so 4 × 4 = 16 teeth. No canines and a single pair of large incisors in each jaw point to a rodent such as a rat. Try it: an adult human has 2 incisors, 1 canine, 2 premolars and 3 molars in each half of each jaw; how many teeth is that? (Answer: 32.)",
+			"practice": "Rules have exceptions. Monotremes lay eggs. Marsupials also form a placenta, but usually a simple and short-lived one. Adult baleen whales have no teeth, anteaters have none at all, and whales have very little hair. In toothed whales the teeth are all alike. Common mistakes are to call whales and dolphins fish, to call bats birds, and to think that the platypus is half bird: its bill only looks like a duck’s bill. In Ukraine the European bison is listed in the Red Book.",
+			"related": "Evidence for Evolution (#175); The Heart and the Cardiac Cycle (#125); Natural Selection and Its Forms (#171)"
+		},
+		"ua": {
+			"idea": "Люди здавна полювали на ссавців, приручали їх і описували будову. 1758 року Карл Лінней ужив у своїй класифікації назву Mammalia, від латинського слова, що означає молочну залозу. Загадкою довго лишався австралійський качкодзьоб: він має хутро й молоко, а водночас, як здавалося, відкладає яйця. 1884 року зоолог Вільям Колдуелл підтвердив, що качкодзьоб справді відкладає яйця, тобто не всі ссавці живородні.",
+			"rules": "Кілька ознак діють разом. Волосяний покрив і підшкірний жир зберігають тепло, а потові залози допомагають його віддавати. Чотирикамерне серце та два відокремлені кола кровообігу постачають багато кисню, що підтримує сталу температуру тіла. Діафрагма, м’яз між грудною та черевною порожнинами, бере участь у вентиляції легень. Зуби сидять у комірках і різняться формою та функцією, тому їжа подрібнюється ще до травлення. Великий передній мозок має розвинену кору, яка забезпечує складну поведінку та навчання. Матері вигодовують дитинчат молоком і піклуються про них. У середньому вусі є три слухові кісточки, а більшість ссавців має вушні раковини.",
+			"method": "Молочні залози: шкірні залози, що виробляють молоко. Різці відрізають, ікла утримують і розривають, малі та великі кутні зуби перетирають їжу. Плацента: орган, через який зародок отримує з крові матері кисень і поживні речовини та віддає продукти обміну. Першозвірі, або яйцекладні (качкодзьоб, єхидни), відкладають яйця, не мають сосків, а малята злизують чи всмоктують молоко з ділянок шкіри. Сумчасті (кенгуру, коала, опосум) народжують дуже маленьких недорозвинених дитинчат, які доростають, прикріпившись до соска, часто в сумці. Плацентарні довше виношують дитинчат у матці та живлять їх через добре розвинену плаценту. Основні ряди плацентарних: гризуни (миша, бобер), найчисленніший ряд; рукокрилі (кажани), єдині ссавці зі справжнім польотом; комахоїдні (їжак, кріт, бурозубка); хижі (вовк, кіт, ведмідь); парнокопитні (корова, олень), які тепер часто об’єднують із китами; непарнокопитні (кінь, носоріг); китоподібні (кити, дельфіни); зайцеподібні (зайці, кролі); примати (лемури, мавпи, людина).",
+			"example": "Щоб визначити місце тварини в системі, спершу з’ясуйте, чи є в неї шерсть і молочні залози. Потім запитайте, як розвиваються дитинчата: з яйця, у сумці чи тривалий час у матці. На черепі дивіться на зуби. Великі різці, що ростуть усе життя, відсутність ікол і широкий проміжок вказують на гризуна або зайцеподібного; великі ікла вказують на хижака. За дикими ссавцями спостерігайте здалеку, а якщо тварина вкусила, промийте рану й негайно зверніться до лікаря через небезпеку сказу.",
+			"mistakes": "На черепі в кожній половині кожної щелепи є 1 різець, 0 ікол, 0 малих кутніх і 3 великі кутні зуби. Скільки всього зубів і чия це може бути тварина? В одній половині однієї щелепи 1 + 0 + 0 + 3 = 4 зуби. Таких половин чотири, тому 4 × 4 = 16 зубів. Відсутність ікол і одна пара великих різців на кожній щелепі вказують на гризуна, наприклад пацюка. Спробуйте самі: у дорослої людини в кожній половині кожної щелепи 2 різці, 1 ікло, 2 малі кутні та 3 великі кутні зуби; скільки це зубів? (Відповідь: 32.)",
+			"practice": "Правила мають винятки. Першозвірі відкладають яйця. У сумчастих плацента також утворюється, але зазвичай проста й недовговічна. Дорослі вусаті кити не мають зубів, мурахоїди зовсім беззубі, а в китів майже немає волосся. У зубатих китів усі зуби однакові. Типові помилки: називати китів і дельфінів рибами, кажанів птахами та вважати качкодзьоба наполовину птахом, хоча його дзьоб лише зовні нагадує качиний. В Україні зубр занесений до Червоної книги.",
+			"related": "Докази еволюції (#175); Серце. Серцевий цикл (#125); Природний добір і його форми (#171)"
+		}
+	}
+}

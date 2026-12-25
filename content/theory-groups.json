@@ -1,0 +1,21 @@
+[
+	{"id": "foundations-of-biology", "label": "Foundations of biology", "labelUa": "Основи біології", "from": 1, "to": 4},
+	{"id": "chemistry-of-life", "label": "Chemistry of life", "labelUa": "Хімічний склад клітини", "from": 5, "to": 14},
+	{"id": "the-cell", "label": "The cell", "labelUa": "Клітина", "from": 15, "to": 25},
+	{"id": "metabolism-and-energy", "label": "Metabolism and energy", "labelUa": "Обмін речовин і перетворення енергії", "from": 26, "to": 32},
+	{"id": "storage-and-expression-of-hereditary-information", "label": "Storage and expression of hereditary information", "labelUa": "Збереження та реалізація спадкової інформації", "from": 33, "to": 45},
+	{"id": "laws-of-heredity", "label": "Laws of heredity", "labelUa": "Закономірності спадковості", "from": 46, "to": 57},
+	{"id": "variation", "label": "Variation", "labelUa": "Закономірності мінливості", "from": 58, "to": 62},
+	{"id": "breeding-and-biotechnology", "label": "Breeding and biotechnology", "labelUa": "Селекція та біотехнологія", "from": 63, "to": 66},
+	{"id": "classification-viruses-and-prokaryotes", "label": "Classification, viruses and prokaryotes", "labelUa": "Систематика, віруси та прокаріоти", "from": 67, "to": 74},
+	{"id": "algae-and-protists", "label": "Algae and protists", "labelUa": "Водорості та одноклітинні еукаріоти", "from": 75, "to": 77},
+	{"id": "fungi-and-lichens", "label": "Fungi and lichens", "labelUa": "Гриби та лишайники", "from": 78, "to": 80},
+	{"id": "plants", "label": "Plants", "labelUa": "Рослини", "from": 81, "to": 95},
+	{"id": "animals-general-features", "label": "Animals: general features", "labelUa": "Тварини: загальні ознаки", "from": 96, "to": 99},
+	{"id": "diversity-of-animals", "label": "Diversity of animals", "labelUa": "Різноманітність тварин", "from": 100, "to": 113},
+	{"id": "the-human-body", "label": "The human body", "labelUa": "Організм людини", "from": 114, "to": 147},
+	{"id": "ecology", "label": "Ecology", "labelUa": "Екологія", "from": 148, "to": 158},
+	{"id": "biosphere", "label": "Biosphere", "labelUa": "Біосфера", "from": 159, "to": 163},
+	{"id": "adaptation", "label": "Adaptation", "labelUa": "Адаптації", "from": 164, "to": 167},
+	{"id": "evolution", "label": "Evolution", "labelUa": "Еволюція", "from": 168, "to": 178}
+]

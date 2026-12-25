@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Biology",
+	"title": "Biology | Learn it, practise it, prove it",
+	"description": "30 Biology theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://biology.webart.work",
+	"image": "https://biology.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Biology | Learn it, practise it, prove it",
+		"description": "30 Biology theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Biology | Learn it, practise it, prove it",
+			"description": "30 Biology theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Biology theories",
+			"description": "Explore all 30 Biology theories across 19 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Biology theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Biology theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Biology practice",
+			"description": "Biology questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Biology climb",
+			"description": "Biology questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Biology World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Biology handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Biology learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Biology.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Biology profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/001-what-life-is-properties-of-living-systems": {
+			"title": "What Life Is: Properties of Living Systems",
+			"description": "No single feature separates the living from the nonliving, so biologists look at a whole set of properties: metabolism, growth and development, reproduction, heredity and variation",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/009-proteins-structure-and-levels-of-organization": {
+			"title": "Proteins: Structure and Levels of Organization",
+			"description": "Proteins are long chains of amino acids joined by peptide bonds. Twenty kinds of amino acids, combined in different orders, give a huge variety of proteins: keratin in hair, hemogl",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/011-enzymes": {
+			"title": "Enzymes",
+			"description": "Enzymes are biological catalysts, mostly proteins, that speed up reactions in cells and are not used up. Each one has an active site that fits particular substrates, so one enzyme ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/012-nucleic-acids-dna-and-rna": {
+			"title": "Nucleic Acids: DNA and RNA",
+			"description": "Nucleic acids are chains of nucleotides that store and use hereditary information. DNA is usually a double helix: two chains held together by the base pairs A–T and G–C. RNA is usu",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/015-cell-theory": {
+			"title": "Cell Theory",
+			"description": "Cell theory says that all living organisms are made of cells, that the cell is their basic unit of structure and function, and that new cells come only from existing cells. An amoe",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/016-prokaryotic-and-eukaryotic-cells": {
+			"title": "Prokaryotic and Eukaryotic Cells",
+			"description": "There are two basic plans of cell structure. A prokaryotic cell has no nucleus: its DNA lies directly in the cytoplasm, in a region called the nucleoid. A eukaryotic cell keeps mos",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/021-mitochondria-and-plastids": {
+			"title": "Mitochondria and Plastids",
+			"description": "Mitochondria and plastids are organelles surrounded by two membranes. Mitochondria release energy from organic substances and store much of it in ATP. Plastids occur in plants and ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/028-cellular-respiration": {
+			"title": "Cellular Respiration",
+			"description": "Cellular respiration releases the energy of organic substances and stores part of it in ATP. Its oxygen stage runs in mitochondria: the Krebs cycle takes the fuel apart into carbon",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/029-photosynthesis-the-light-dependent-reactions": {
+			"title": "Photosynthesis: the Light-Dependent Reactions",
+			"description": "The light-dependent reactions are the first stage of photosynthesis. In the thylakoid membranes of chloroplasts, chlorophyll absorbs light, water is split, oxygen is released, and ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/030-photosynthesis-the-light-independent-reactions-and-limiting-facto": {
+			"title": "Photosynthesis: the Light-Independent Reactions and Limiting Factors",
+			"description": "In the second stage of photosynthesis, the stroma of the chloroplast turns carbon dioxide into sugar. This series of reactions, the Calvin cycle, uses ATP and NADPH made in the lig",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/037-translation-and-protein-biosynthesis": {
+			"title": "Translation and Protein Biosynthesis",
+			"description": "Translation is the stage of protein biosynthesis in which a ribosome reads messenger RNA (mRNA) three nucleotides at a time and joins amino acids into a polypeptide in that order. ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/040-mitosis": {
+			"title": "Mitosis",
+			"description": "Mitosis is the division of a eukaryotic cell nucleus that gives two nuclei with the same set of chromosomes as the parent nucleus. The cytoplasm then usually divides too. This is h",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/041-meiosis": {
+			"title": "Meiosis",
+			"description": "Meiosis is two successive divisions after a single copying of DNA. From one diploid cell it gives four haploid cells that differ genetically. In humans it produces sperm and eggs w",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/046-basic-concepts-of-genetics": {
+			"title": "Basic Concepts of Genetics",
+			"description": "Genetics studies heredity and variation. Its basic unit is the gene, a section of DNA with information about a protein or an RNA molecule. A gene can exist in different versions, c",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/048-mendels-first-and-second-laws": {
+			"title": "Mendel's First and Second Laws",
+			"description": "When two pure lines that differ in one trait are crossed, all first-generation (F₁) hybrids look alike and show the dominant trait. When these hybrids are crossed with each other, ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/051-dihybrid-cross-and-independent-assortment": {
+			"title": "Dihybrid Cross and Independent Assortment",
+			"description": "A dihybrid cross follows two traits at once. If pea plants heterozygous for both seed color and seed shape are crossed, their offspring show four phenotypes in a ratio close to 9 :",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/061-mutations-and-their-types": {
+			"title": "Mutations and Their Types",
+			"description": "A mutation is a lasting change in the genetic material. It can alter a single nucleotide pair in a gene, rearrange a piece of a chromosome or change the number of chromosomes. For ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/070-viruses-structure-and-replication": {
+			"title": "Viruses: Structure and Replication",
+			"description": "A virus is a tiny non-cellular particle made of genetic material (DNA or RNA) inside a protein coat. It has no ribosomes and no metabolism of its own, so it can multiply only insid",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/072-bacteria-structure-and-life-processes": {
+			"title": "Bacteria: Structure and Life Processes",
+			"description": "Bacteria are single-celled organisms without a nucleus. Their DNA lies in the cytoplasm, and most have a firm cell wall. They live almost everywhere: in soil, water and your intest",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/084-the-leaf": {
+			"title": "The Leaf",
+			"description": "A leaf is a side organ of the shoot that mainly carries out photosynthesis, gas exchange and transpiration (the evaporation of water). Its flat blade catches light, and tiny pores ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/088-pollination-and-double-fertilization": {
+			"title": "Pollination and Double Fertilization",
+			"description": "Pollination is the transfer of pollen from an anther to a stigma. Bees, wind and other agents carry it, or it moves within one flower. Then a pollen tube delivers two sperm cells i",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/112-mammals": {
+			"title": "Mammals",
+			"description": "Mammals are vertebrates that feed their young with milk from mammary glands. Most have hair, a diaphragm, teeth of different types and a well developed cerebral cortex, and they ke",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/122-blood-composition-and-functions": {
+			"title": "Blood: Composition and Functions",
+			"description": "Blood is a liquid connective tissue made of plasma and formed elements: red blood cells, white blood cells and platelets. Red cells carry oxygen, white cells defend the body and pl",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/125-the-heart-and-the-cardiac-cycle": {
+			"title": "The Heart and the Cardiac Cycle",
+			"description": "The human heart is a muscular pump with two atria and two ventricles. Valves let blood move only one way. One cardiac cycle at rest lasts about 0.8 seconds: the atria contract, the",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/129-innate-and-adaptive-immunity": {
+			"title": "Innate and Adaptive Immunity",
+			"description": "Immunity is the body’s defence against pathogens and foreign substances. Innate immunity acts at once and in much the same way against many threats: skin, mucus and cells that swal",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/134-digestion-in-the-intestines-liver-and-pancreas": {
+			"title": "Digestion in the Intestines, Liver and Pancreas",
+			"description": "Most digestion and almost all absorption of nutrients happen in the small intestine. The pancreas sends enzymes there, and the liver sends bile, which breaks large fat drops into t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/152-biotic-interactions": {
+			"title": "Biotic Interactions",
+			"description": "Biotic interactions are the ways living organisms affect each other. An effect can be helpful, harmful or neutral for each side. Two plants compete for light, a fox hunts a vole, a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/154-food-chains-food-webs-and-trophic-levels": {
+			"title": "Food Chains, Food Webs and Trophic Levels",
+			"description": "A food chain shows who eats whom and how matter and energy pass along: grass, grasshopper, frog, stork. Each step is a trophic level. In nature chains cross and form food webs, bec",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/171-natural-selection-and-its-forms": {
+			"title": "Natural Selection and Its Forms",
+			"description": "Natural selection is the unequal survival and reproduction of individuals whose inherited traits differ. Traits that help leave more offspring become more common in a population ov",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/175-evidence-for-evolution": {
+			"title": "Evidence for Evolution",
+			"description": "Evidence for evolution comes from many independent sources: fossils, body structure, embryos, the geographic spread of species and DNA. All point to the same conclusion: living spe",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}
